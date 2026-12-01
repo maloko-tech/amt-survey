@@ -147,13 +147,12 @@ conducted at {INSTITUTION}.
 
 **What you will do.** You will play a short game in which you decide how many
 widgets to order for a shop ({N_ROUNDS} rounds), and then answer a few questions
-about yourself and the game. This takes about **20–25 minutes**.
+about yourself and the game. This takes **around 30 min**.
 
-**Voluntary participation.** Taking part is voluntary. You may stop at any time
-by closing this window, without giving a reason and without any disadvantage.
+**Voluntary participation.** Taking part is voluntary.
 
-**Data.** Your answers are stored under your participant ID only and are used
-for research purposes only.
+**Data.** Your answers are stored under your participant ID, and used only for
+research purposes.
 """
 
 CONSENT_QUESTIONS = [
