@@ -8,7 +8,7 @@ A newsvendor experiment with a short survey, based on Käki, Liesiö, Salo & Tal
 - The participant ID is in the URL (`?pid=P001`). After a reload, the app restores the page, the answers and the game state from the server.
 - Each participant gets **one row** in a Google Sheet (worksheet `widget_game_v2`), with a local CSV as fallback.
 - At the end of the session, the instructor announces the **top 3 by score** from the admin page (`?admin=1`).
-- Estimated time per participant: **about 20–25 minutes** (game about 10 min, survey and control questions about 5 min, the rest instructions, comprehension check and debrief).
+- Estimated time per participant: **around 30 minutes** (game about 10 min, survey and control questions about 5 min, the rest instructions, comprehension check and debrief).
 
 ## Design
 
